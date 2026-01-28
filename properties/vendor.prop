@@ -2,6 +2,7 @@
 bluetooth.device.default_name=realme GT3 240W
 
 # Graphics
+ro.surface_flinger.game_default_frame_rate_override=144
 ro.surface_flinger.set_idle_timer_ms=250
 ro.surface_flinger.set_touch_timer_ms=300
 
