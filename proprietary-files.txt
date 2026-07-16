@@ -1480,6 +1480,21 @@ vendor/firmware/evautil64.b07
 vendor/firmware/evautil64.b08
 vendor/firmware/evautil64.mdt
 
+# Face unlock
+odm/lib64/libstfaceunlockocl.so
+
+# Face unlock firmware
+odm/vendor/firmware/facereg.b00
+odm/vendor/firmware/facereg.b01
+odm/vendor/firmware/facereg.b02
+odm/vendor/firmware/facereg.b03
+odm/vendor/firmware/facereg.b04
+odm/vendor/firmware/facereg.b05
+odm/vendor/firmware/facereg.b06
+odm/vendor/firmware/facereg.b07
+odm/vendor/firmware/facereg.b08
+odm/vendor/firmware/facereg.mdt
+
 # Fingerprint firmware
 odm/vendor/firmware/uff_jv.b00
 odm/vendor/firmware/uff_jv.b01
