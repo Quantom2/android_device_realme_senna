@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The CyanogenMod Project
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+
+<resources>
+    <!-- RGB notification and battery lights with pulsing and adjustable brightness. -->
+    <integer name="config_deviceLightCapabilities" translatable="false">235</integer>
+</resources>
