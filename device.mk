@@ -69,6 +69,8 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     android.hardware.vibrator.service.oplus-richtap
 
+$(call soong_config_set_bool,OPLUS_LINEAGE_VIBRATOR_HAL,LEGACY_RICHTAP,true)
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/oneplus/sm8450-common/common.mk)
 
