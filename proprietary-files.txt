@@ -5,6 +5,42 @@
 odm/etc/acdbdata/Audio_Parameter_Version.txt
 odm/etc/acdbdata/acdb_cal.acdb
 
+# ADSP modules
+odm/lib/rfsa/adsp/libsnpe_dsp_v65_domains_v2_skel.so
+odm/lib/rfsa/adsp/libsnpe_dsp_v66_domains_v2_skel.so
+odm/lib/rfsa/adsp/libsnpe_dsp_v68_domains_v3_skel.so
+odm/lib/rfsa/adsp/QNN_lib/libQnnHtpV69Skel.so
+odm/lib/rfsa/adsp/aiboost/libaiboostubwc_skel.so
+odm/lib/rfsa/adsp/aiboost/libQnnHtpV69Skel.so
+odm/lib/rfsa/adsp/capi_v3_oprec.so
+odm/lib/rfsa/adsp/libSnpeHtpV68Skel.so
+odm/lib/rfsa/adsp/libSnpeHtpV69Skel.so
+odm/lib/rfsa/adsp/libSuperRawPost_skel.so
+odm/lib/rfsa/adsp/libVDHexagonBlurless_v2_skel.so
+odm/lib/rfsa/adsp/libarc_gk_pt_hvx_skel.so
+odm/lib/rfsa/adsp/libarc_htp_driver_skel.so
+odm/lib/rfsa/adsp/libarcsoft_dualcam_refocus_5221_skel.so
+odm/lib/rfsa/adsp/libarcsoft_dualcam_refocus_skel.so
+odm/lib/rfsa/adsp/libarcsoft_hdrplus_hvx_skel.so
+odm/lib/rfsa/adsp/libarcsoft_portraitSN_hvx_skel.so
+odm/lib/rfsa/adsp/libc++.so.1
+odm/lib/rfsa/adsp/libc++abi.so.1
+odm/lib/rfsa/adsp/libcalculator_skel.so
+odm/lib/rfsa/adsp/libhdr_skel.so
+odm/lib/rfsa/adsp/libhvxFaceBeautyPre_skel.so
+odm/lib/rfsa/adsp/libktvdrc.so
+odm/lib/rfsa/adsp/libktveffect.so
+odm/lib/rfsa/adsp/libktveq.so
+odm/lib/rfsa/adsp/libktvns.so
+odm/lib/rfsa/adsp/libktvpitchshift.so
+odm/lib/rfsa/adsp/libktvreverb.so
+odm/lib/rfsa/adsp/libktvvolume.so
+odm/lib/rfsa/adsp/libtfadsp_rx.so
+odm/lib/rfsa/adsp/libtfadsp_tx.so
+odm/lib/rfsa/adsp/libvdblurless_5.0.2_skel.so
+odm/lib/rfsa/adsp/libvdblurless_skel.so
+odm/lib/rfsa/adsp/libvdsuperphoto_skel.so
+
 # Audio configs
 odm/etc/mixer_paths.xml
 odm/etc/resourcemanager.xml
@@ -1541,6 +1577,31 @@ vendor/firmware/gmu_gen70000.bin
 vendor/gpu/kbc/sequence_manifest.bin
 vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
+
+# Neural networks
+odm/lib64/aiboost/libQnnHtp.so;MODULE_SUFFIX=.aiboost
+odm/lib64/aiboost/libQnnHtpPrepare.so;MODULE_SUFFIX=.aiboost
+odm/lib64/aiboost/libQnnHtpV69Stub.so;MODULE_SUFFIX=.aiboost
+odm/lib64/aiboost/libQnnSystem.so;MODULE_SUFFIX=.aiboost
+odm/lib64/aiframe/cdsp/signed/libQnnHtpV69Skel.so;MODULE_SUFFIX=.aiframe_signed
+odm/lib64/aiframe/cdsp/unsigned/libQnnHtpV69Skel.so;MODULE_SUFFIX=.aiframe_unsigned
+odm/lib64/aiframe/libQnnHtp.so;MODULE_SUFFIX=.aiframe
+odm/lib64/aiframe/libQnnHtpPrepare.so;MODULE_SUFFIX=.aiframe
+odm/lib64/aiframe/libQnnHtpV69Stub.so;MODULE_SUFFIX=.aiframe
+odm/lib64/aiframe/libQnnSystem.so;MODULE_SUFFIX=.aiframe
+odm/lib64/aiframe/libaiboost_qnn_external_delegate.so;FIX_SONAME
+odm/lib64/aiframe/libqcom_llm.so
+odm/lib64/aiframe/libtransformer_lite.so
+odm/lib64/QNN_lib/libQnnHtp.so
+odm/lib64/QNN_lib/libQnnHtpPrepare.so
+odm/lib64/QNN_lib/libQnnHtpV69Stub.so
+odm/lib64/libaiboost.so
+odm/lib64/libaiboost_llm.so
+odm/lib64/libaiboost_qnn_sr.so
+odm/lib64/libaiboost_sr.so
+odm/lib64/libaiboost_hexagon.so
+odm/lib64/libaiboost_ubwc.so
+odm/lib64/libc++_shared.so
 
 # NFC configs
 odm/etc/nfc/libnfc-mtp-SN100.conf_22623:vendor/etc/libnfc-nxp.conf
