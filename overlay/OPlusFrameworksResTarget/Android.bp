@@ -7,3 +7,10 @@ runtime_resource_overlay {
     name: "OPlusFrameworksResTarget",
     device_specific: true,
 }
+
+runtime_resource_overlay {
+    name: "OPlusFrameworksResTargetNeo5",
+    manifest: "AndroidManifest-Neo5.xml",
+    resource_dirs: ["res-Neo5"],
+    device_specific: true,
+}
