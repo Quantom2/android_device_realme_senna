@@ -24,6 +24,9 @@ $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/realme/senna)
 $(call soong_config_set_bool,qtidisplay,pxlw_hw_iris5,true)
 
 # Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.oplus
+
 $(call soong_config_set,surfaceflinger,udfps_lib,//hardware/oplus:libudfps_extension.oplus)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
