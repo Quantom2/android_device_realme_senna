@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "android.hardware.light-service.senna",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["android.hardware.light-service.senna.rc"],
+    vintf_fragments: ["android.hardware.light-service.senna.xml"],
+    srcs: [
+        "Lights.cpp",
+        "service.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libbinder_ndk",
+        "android.hardware.light-V2-ndk",
+    ],
+}
