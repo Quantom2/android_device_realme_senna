@@ -20,9 +20,9 @@ from extract_utils.main import (
 namespace_imports = [
     'hardware/oplus',
     'hardware/pixelworks/interfaces',
-    'hardware/qcom-caf/sm8550',
-    'vendor/oneplus/sm8550-common',
-    'vendor/qcom/opensource/display',
+    'hardware/qcom-caf/sm8450',
+    'vendor/oneplus/sm8450-common',
+    'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
@@ -84,8 +84,8 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'salami',
-    'oneplus',
+    'senna',
+    'realme',
     namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
@@ -94,6 +94,6 @@ module = ExtractUtilsModule(
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
-        module, 'sm8550-common', module.vendor
+        module, '../oneplus/sm8450-common', module.vendor
     )
     utils.run()
