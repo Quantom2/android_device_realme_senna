@@ -1,2 +1,5 @@
+# Display
+sys.brightness.disable_gamma_conversion=1
+
 # IFAA
 sys.oplus.ifaa.model=realme-R21605
