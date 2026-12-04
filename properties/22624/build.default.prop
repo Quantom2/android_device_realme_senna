@@ -1,0 +1,15 @@
+# realme GT Neo5 (150W) - identity from RMX3706_15.0.0.510(CN01)
+
+# Device info
+ro.product.odm.device=RE5860
+ro.product.odm.model=RMX3706
+ro.product.odm.name=RMX3706
+
+# Regional properties
+ro.vendor.oplus.regionmark=CN
+
+# Bluetooth
+bluetooth.device.default_name=realme GT Neo5
+
+# USB
+vendor.usb.product_string=realme GT Neo5

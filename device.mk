@@ -49,6 +49,8 @@ PRODUCT_PACKAGES += \
     OPlusFrameworksResTarget \
     OPlusFrameworksResTargetNeo5 \
     OPlusSettingsProviderResTarget \
+    OPlusSettingsProviderResTargetNeo5 \
+    OPlusSettingsProviderResTargetNeo5240W \
     OPlusSettingsResTarget \
     OPlusSystemUIResTarget
 

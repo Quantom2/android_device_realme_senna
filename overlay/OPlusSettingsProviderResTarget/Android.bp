@@ -7,3 +7,17 @@ runtime_resource_overlay {
     name: "OPlusSettingsProviderResTarget",
     device_specific: true,
 }
+
+runtime_resource_overlay {
+    name: "OPlusSettingsProviderResTargetNeo5",
+    manifest: "AndroidManifest-Neo5.xml",
+    resource_dirs: ["res-Neo5"],
+    device_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "OPlusSettingsProviderResTargetNeo5240W",
+    manifest: "AndroidManifest-Neo5240W.xml",
+    resource_dirs: ["res-Neo5240W"],
+    device_specific: true,
+}

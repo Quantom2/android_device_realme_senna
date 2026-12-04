@@ -1,0 +1,16 @@
+# realme GT3 (240W) - identity from RMX3709_15.0.0.510(EX01)
+
+# Device info
+ro.product.odm.device=REE2B2L1
+ro.product.odm.model=RMX3709
+ro.product.odm.name=RMX3709TR
+
+# Regional properties
+ro.vendor.oplus.regionmark=TR
+ro.vendor.oplus.radio.sar_regionmark=EUEX
+
+# Bluetooth
+bluetooth.device.default_name=realme GT3 240W
+
+# USB
+vendor.usb.product_string=realme GT3 240W
