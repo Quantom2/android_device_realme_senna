@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 11 5G (CPH2449_16.0.5.1301(EX01)).
+## are from realme GT3 240W (16.0.5.1320(EX01), RMX3709_11.H.45).
 
 abl.img;AB
 aop.img;AB
@@ -15,6 +15,7 @@ imagefv.img;AB
 keymaster.img;AB
 modem.img;AB
 oplus_sec.img;AB
+oplusstanvbk.img;AB
 qupfw.img;AB
 shrm.img;AB
 splash.img;AB
