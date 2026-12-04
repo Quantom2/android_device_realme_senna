@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "init.senna.charger.rc",
+    src: "init.senna.charger.rc",
+    sub_dir: "init",
+    vendor: true,
+    recovery_available: true,
+}
