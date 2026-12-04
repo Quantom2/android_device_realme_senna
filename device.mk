@@ -21,7 +21,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946336619243649.xml
 
 $(call soong_config_set,qtidisplay,pxlw_vendor_namespace,vendor/realme/senna)
-$(call soong_config_set_bool,qtidisplay,pxlw_hw_iris5,true)
 
 # Fingerprint
 PRODUCT_PACKAGES += \
