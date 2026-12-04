@@ -61,6 +61,7 @@ PRODUCT_PACKAGES += \
 
 CHARGER_CONFIG_FILES := $(wildcard \
     $(LOCAL_PATH)/configs/charger/*/odm/firmware/fastchg/*.txt \
+    $(LOCAL_PATH)/configs/charger/*/odm/firmware/fastchg/*.csv \
     $(LOCAL_PATH)/configs/charger/*/odm/firmware/fastchg/*/*.txt)
 
 PRODUCT_COPY_FILES += $(foreach f,$(CHARGER_CONFIG_FILES), \
