@@ -410,10 +410,10 @@
          @see https://www.w3.org/TR/SVG/paths.html#PathData
          -->
     <string translatable="false" name="config_mainBuiltInDisplayCutout">
-        M 154,83
-        M 111,83
-        A 43,43 0 1,0 197,83
-        A 43,43 0 1,0 111,83
+        M 620,74
+        M 583,74
+        A 37,37 0 1,0 657,74
+        A 37,37 0 1,0 583,74
         Z
         @left
     </string>
@@ -425,10 +425,10 @@
          config_mainBuiltInDisplayCutout
          -->
     <string translatable="false" name="config_mainBuiltInDisplayCutoutRectApproximation">
-        M 0,0
-        H 236
-        V 136
-        H 0
+        M 583,0
+        h 74
+        v 111
+        h -74
         Z
         @left
     </string>

@@ -5,10 +5,10 @@
 -->
 <resources>
     <!-- the padding on the start of the statusbar -->
-    <dimen name="status_bar_padding_start">0px</dimen>
+    <dimen name="status_bar_padding_start">62px</dimen>
 
     <!-- the padding on the end of the statusbar -->
-    <dimen name="status_bar_padding_end">16px</dimen>
+    <dimen name="status_bar_padding_end">0px</dimen>
 
     <!-- the padding on the top of the statusbar (usually 0) -->
     <dimen name="status_bar_padding_top">16px</dimen>
@@ -21,12 +21,15 @@
 
     <!-- Location on the screen of the center of the physical power button. This is a reasonable
     default that should be overridden by device-specific overlays. -->
-    <dimen name="physical_power_button_center_screen_location_y">1000px</dimen>
+    <dimen name="physical_power_button_center_screen_location_y">1200px</dimen>
 
     <!-- Default device corner radius, used for assist UI -->
     <dimen name="config_rounded_mask_size">156px</dimen>
 
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->
-    <item name="pixel_pitch" format="float" type="dimen">48.3</item>
+    <item name="pixel_pitch" format="float" type="dimen">56.5</item>
+
+    <!-- Keep the keyguard charging indication clear of the UDFPS affordance. -->
+    <dimen name="keyguard_indication_margin_bottom">0px</dimen>
 </resources>
