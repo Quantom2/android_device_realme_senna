@@ -40,7 +40,7 @@
        significantly, so should be measured on the shipping platform
        with a power meter. -->
   <item name="none">0</item>
-  <item name="ambient on">53.35</item>
+  <item name="ambient.on">53.35</item>
   <item name="screen.on">93.32</item>  <!-- ~200mA -->
   <item name="screen.full">202.46</item>  <!-- ~300mA -->
   <item name="bluetooth.active">46</item> <!-- Bluetooth data transfer, ~10mA -->
@@ -81,7 +81,7 @@
       <value>183.8</value>
       <value>221.3</value>
       <value>374.6</value>
-      <value>542.8.8</value>
+      <value>542.8</value>
   </array>
   <item name="modem.controller.voltage">800</item>
 
